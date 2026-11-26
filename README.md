@@ -1,4 +1,4 @@
-# 🛠️ MacOS Sequoia Haswell OpenCore 1.0.7
+# 🛠️ MacOS Tahoe Haswell OpenCore 1.0.7
 
 My daily driver Hackintosh configuration for Haswell (4th-Gen) of Intel Core running with H81 chipset.
 
@@ -12,7 +12,7 @@ My daily driver Hackintosh configuration for Haswell (4th-Gen) of Intel Core run
 | Audio         | Realtek ALC887 (`alcid=7`)                                                                |
 | Network       | Realtek® RTL8111G Onboard                                                                 |
 | Bluetooth     | TP-Link UB500 (RTL8761BU)                                                                 |
-| Boot-Args     | `amfi=0x80 ipc_control_port_options=0 alcid=7` |
+| Boot-Args     | `-v keepsyms=1 debug=0x100 amfi=0x80 ipc_control_port_options=0 alcid=7 -igfxnohdmi`      |
 | SMBIOS        | iMac20,1 (Desktop with dGPU)[^2]                                                          |
 
 > [!NOTE]
@@ -40,16 +40,16 @@ If you are using an incompatible graphic card (dropped support, etc.) you should
 
 ## 🔧 Improvements
 
--   This version was initially prepared using OpenCore 1.0.7 for macOS Tahoe (26).
--   This EFI config has been tested on macOS Sequoia and it was running well (15.7.7).
--   This EFI config has not yet been tested with macOS Tahoe (26). I don't know if this version is still Hackintosh-able or if it still supports Intel-based systems. This version is still in the Developer Beta stage at the time of writing this text.
+-   This version was initially prepared using OpenCore 1.0.7.
+-   This EFI config has been tested on MacOS Tahoe and it was running well (26.7.3).
+-   This version is Still in the Developer Beta stage at the time of writing this text.
 
 > [!NOTE]
 > If you want to upgrading to latest macOS version such as Tahoe (26) or newer version, take a look at supported device models first and just change the SMBIOS on the `config.plist` with the supported SMBIOS value using GenSMBIOS tool and you are ready to upgrade.
 
 ## 🖼️ Screenshots
 
-These are screenshots that I took on macOS Sequoia (version 15.7.7).
+These are screenshots that I took on macOS Tahoe (version 26.7.3).
 
 ![Image 1](assets/image.png)
 
